@@ -1,0 +1,15 @@
+
+# Binarios de Linux
+unix_list
+sock_init
+time_console
+time_server
+tcp_client
+
+# Binarios de Windows
+*.exe
+
+# Temporales de Vim y compilación
+*.swp
+*.swo
+*.o
