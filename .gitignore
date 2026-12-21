@@ -13,3 +13,8 @@ tcp_client
 *.swp
 *.swo
 *.o
+udp_client
+udp_recvfrom
+udp_sendto
+udp_serve_toupper
+udp_serve_toupper_simple
