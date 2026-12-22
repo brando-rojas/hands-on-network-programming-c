@@ -18,3 +18,7 @@ udp_recvfrom
 udp_sendto
 udp_serve_toupper
 udp_serve_toupper_simple
+repaso-cap02-04/*
+!repaso-cap02-04/*.c
+!repaso-cap02-04/*.md
+!repaso-cap02-04/*.sh
